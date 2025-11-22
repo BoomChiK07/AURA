@@ -1,0 +1,13 @@
+transformers>=4.40.0
+datasets>=2.18.0
+sentence-transformers>=2.6.0
+faiss-cpu
+accelerate
+bitsandbytes
+peft
+trl
+torch
+tqdm
+pandas
+unidecode
+scikit-learn
